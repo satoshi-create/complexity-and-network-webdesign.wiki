@@ -24,9 +24,9 @@ This wiki is your gateway to the ecosystem, concepts, and contribution guide.
 
 | Term             | Description                                                |
 |------------------|------------------------------------------------------------|
-| Emergence        | Patterns arising from local interactions                   |
-| Network Thinking | Seeing culture, ecology, and systems as interconnected     |
-| Emaki UI         | A horizontal scroll interface inspired by Japanese picture scrolls |
+| Biological      |                |
+| Cultural |   |
+| Emergent         |  |
 
 ---
 
