@@ -13,7 +13,7 @@ This wiki is your gateway to the ecosystem, concepts, and contribution guide.
 
 ## 🔍 Where to Start
 
-- ✨ [What is CANW?](https://github.com/your-name/your-repo/wiki/What-is-CANW)
+- ✨ [What is CANW?](https://github.com/satoshi-create/complexity-and-network-webdesign/wiki/What-is-CANW)
 - 🧱 [How to Propose a Project](https://github.com/your-name/your-repo/wiki/Proposing-a-New-Project)
 - 📜 [Explore Emaki Viewer](https://github.com/your-name/your-repo/wiki/Horizontal-Scroll-Emaki)
 - 📊 [Fungi Network: MVP](https://github.com/your-name/your-repo/wiki/Fungi-Network)
