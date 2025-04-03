@@ -1,5 +1,3 @@
-# 🌐 What is CANW?
-
 **CANW** stands for **Complexity and Network Webdesign**.
 
 It is an open-source design ecosystem that explores how to represent complexity in a way that stays true to its messy, lifelike nature — especially in the age of AI.
